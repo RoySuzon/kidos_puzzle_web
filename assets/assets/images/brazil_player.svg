@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Radial gradient for realistic soccer ball shading -->
+  <defs>
+    <radialGradient id="ballShade" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="85%" stop-color="#e0e0e0"/>
+      <stop offset="100%" stop-color="#b8b8b8"/>
+    </radialGradient>
+  </defs>
+  
+  <!-- Ball Shadow -->
+  <ellipse cx="80" cy="94" rx="10" ry="2" fill="rgba(0, 0, 0, 0.2)"/>
+  
+  <!-- Soccer Ball -->
+  <g id="soccer-ball">
+    <circle cx="80" cy="85" r="9" fill="url(#ballShade)" stroke="#111111" stroke-width="1.5"/>
+    <path d="M 80 76 L 80 79 M 80 94 L 80 91 M 71 85 L 74 85 M 89 85 L 86 85" stroke="#111111" stroke-width="1.2"/>
+    <polygon points="80,81 83,83 82,87 78,87 77,83" fill="#111111"/>
+    <path d="M 80 81 L 80 76 M 83 83 L 88 81 M 82 87 L 86 90 M 78 87 L 74 90 M 77 83 L 72 81" stroke="#111111" stroke-width="1.2"/>
+  </g>
+
+  <!-- Player Shadow -->
+  <ellipse cx="48" cy="93" rx="22" ry="4" fill="rgba(0, 0, 0, 0.25)"/>
+
+  <!-- Left Leg (back leg, extending back to left) -->
+  <g id="left-leg">
+    <!-- Thigh (blue shorts/skin) -->
+    <path d="M 42 62 L 25 70 L 28 75 L 44 66 Z" fill="#0047AB"/>
+    <!-- Calf (skin/sock) -->
+    <path d="M 25 70 L 16 83 L 20 86 L 28 75 Z" fill="#FFDBAC"/>
+    <!-- Yellow/Green Soccer Sock -->
+    <path d="M 22 75 L 18 80 L 21 82 L 25 77 Z" fill="#FFDF00"/>
+    <path d="M 23 73 L 21 76 L 24 78 L 26 75 Z" fill="#009B3A"/>
+    <!-- Cleat (black/white) -->
+    <path d="M 16 83 Q 12 87 11 88 L 16 90 Q 18 89 20 86 Z" fill="#111111"/>
+    <path d="M 11 88 L 9 90 M 13 89 L 12 91 M 16 90 L 15 92" stroke="#ffffff" stroke-width="1" stroke-linecap="round"/>
+  </g>
+
+  <!-- Right Leg (front leg, stepping forward to right) -->
+  <g id="right-leg">
+    <!-- Thigh -->
+    <path d="M 52 62 L 62 74 L 56 78 L 48 66 Z" fill="#0047AB"/>
+    <!-- Calf -->
+    <path d="M 62 74 L 66 88 L 71 87 L 66 75 Z" fill="#FFDBAC"/>
+    <!-- Yellow/Green Soccer Sock -->
+    <path d="M 63 77 L 64 82 L 69 81 L 67 76 Z" fill="#FFDF00"/>
+    <path d="M 62 75 L 63 78 L 68 77 L 67 74 Z" fill="#009B3A"/>
+    <!-- Cleat -->
+    <path d="M 66 88 Q 68 92 73 92 L 74 90 Q 72 88 71 87 Z" fill="#111111"/>
+    <path d="M 68 92 L 68 94 M 71 92 L 71 94 M 73 91 L 74 93" stroke="#ffffff" stroke-width="1" stroke-linecap="round"/>
+  </g>
+
+  <!-- Torso / Jersey (Yellow with Green Collar/Sleeves) -->
+  <g id="torso">
+    <!-- Yellow shirt body -->
+    <path d="M 40 38 C 45 35 55 35 60 38 L 56 63 C 50 64 45 64 38 63 Z" fill="#FFDF00"/>
+    
+    <!-- CBF Crest (Blue/White mini shield on left chest) -->
+    <path d="M 52 44 Q 54 44 54 46 Q 54 49 52 50 Q 50 49 50 46 Q 50 44 52 44 Z" fill="#0047AB"/>
+    <circle cx="52" cy="47" r="1" fill="#ffffff"/>
+
+    <!-- Green collar -->
+    <path d="M 47 37 Q 50 42 53 37 Q 52 35 48 35 Z" fill="#009B3A"/>
+    
+    <!-- Blue Shorts (waist/hips) -->
+    <path d="M 38 61 C 44 62 50 62 56 61 L 55 67 C 49 68 44 68 39 67 Z" fill="#0047AB"/>
+    <!-- Green side stripes on shorts -->
+    <path d="M 55 61 L 56 65" stroke="#FFDF00" stroke-width="1.5"/>
+  </g>
+
+  <!-- Left Arm (swinging back) -->
+  <g id="left-arm">
+    <!-- Sleeve -->
+    <path d="M 40 38 L 32 44 L 34 47 Z" fill="#009B3A"/>
+    <!-- Arm -->
+    <path d="M 33 45 L 24 50 L 22 45" stroke="#FFDBAC" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+
+  <!-- Right Arm (swinging forward) -->
+  <g id="right-arm">
+    <!-- Sleeve -->
+    <path d="M 58 38 L 66 43 L 64 47 Z" fill="#FFDF00"/>
+    <path d="M 64 43 L 66 44 L 64 47" stroke="#009B3A" stroke-width="1"/>
+    <!-- Arm -->
+    <path d="M 65 44 L 75 52 L 71 58" stroke="#FFDBAC" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+
+  <!-- Head & Face -->
+  <g id="head">
+    <!-- Neck -->
+    <path d="M 47 37 L 47 33 L 53 33 L 53 37 Z" fill="#FFDBAC"/>
+    <!-- Head/Face shape -->
+    <path d="M 44 26 C 44 18 56 18 56 26 C 56 31 44 31 44 26 Z" fill="#FFDBAC"/>
+    <!-- Detailed hair (black athletic fade/curly top) -->
+    <path d="M 43 25 C 42 16 57 15 57 23 C 55 23 54 22 53 23 C 51 22 48 23 47 22 C 45 23 44 23 43 25 Z" fill="#111111"/>
+    <circle cx="53" cy="24" r="1.2" fill="#111111"/> <!-- Eye -->
+    <path d="M 51 28 Q 53 30 54 28" stroke="#111111" stroke-width="1" fill="none"/> <!-- Smile -->
+  </g>
+</svg>

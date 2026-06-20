@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 120" width="60" height="120">
+  <!-- Cap (light green/yellow) -->
+  <rect x="18" y="10" width="24" height="10" rx="3" fill="#A8D530"/>
+  
+  <!-- Neck of the bottle -->
+  <path d="M 22 20 Q 22 40 15 45 L 45 45 Q 38 40 38 20 Z" fill="#009B3A"/>
+  
+  <!-- Body of the bottle -->
+  <path d="M 15 45 C 10 50 10 90 12 110 C 13 115 47 115 48 110 C 50 90 50 50 45 45 Z" fill="#009B3A" stroke="#006400" stroke-width="2"/>
+  
+  <!-- Bottle reflections (for glass look) -->
+  <path d="M 16 50 C 13 65 13 95 15 108" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.3"/>
+  <path d="M 44 50 C 47 65 47 95 45 108" stroke="#004D1A" stroke-width="1.5" stroke-linecap="round" fill="none" opacity="0.4"/>
+
+  <!-- Red 7up Badge -->
+  <circle cx="30" cy="75" r="14" fill="#E31B23" stroke="#FFFFFF" stroke-width="1.5"/>
+  
+  <!-- "7" text -->
+  <text x="24" y="81" font-family="Arial, sans-serif" font-weight="900" font-size="18" fill="#FFFFFF">7</text>
+  
+  <!-- "up" text -->
+  <text x="34" y="74" font-family="Arial, sans-serif" font-weight="bold" font-size="9" fill="#FFFFFF">u</text>
+  <text x="39" y="77" font-family="Arial, sans-serif" font-weight="bold" font-size="9" fill="#FFFFFF">p</text>
+  
+  <!-- Bubbles (lemon-lime theme) -->
+  <circle cx="20" cy="98" r="2" fill="#FFFFFF" opacity="0.6"/>
+  <circle cx="40" cy="95" r="1.5" fill="#FFFFFF" opacity="0.6"/>
+  <circle cx="28" cy="103" r="1" fill="#FFFFFF" opacity="0.5"/>
+  <circle cx="25" cy="55" r="1.5" fill="#FFFFFF" opacity="0.4"/>
+  <circle cx="35" cy="58" r="2" fill="#FFFFFF" opacity="0.4"/>
+</svg>
